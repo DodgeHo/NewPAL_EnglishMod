@@ -1,0 +1,15 @@
+{
+  "deployed_at": "2026-12-11T00:40:59.834962",
+  "route": "Route 1: full DOS/98 coverage + Ding-curated patch TSV + proportional kerning + pixel word-wrap",
+  "deployed_files": {
+    "winmm.dll": {
+      "size": 28672,
+      "sha256": "A5C384EC2D5E925106D869F44E859C4B13F876E1DD43787EF2260550CEEC7572"
+    },
+    "newpal_en_patch.tsv": {
+      "size": 485308,
+      "sha256": "218391918362BE0439CDF10C38F3660E8822C3F1446131B263C59480B7E25B2B"
+    }
+  },
+  "untouched_game_talk1_sha256": "8A9891679877976E888C475D631F832DD7824F72C57866089F266C8E325176A6"
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "file": "talk1.dat",
+    "message_index": 679,
+    "raw_hex": "254332b8ccadb1a6b3a2b4a2afa2afa4e5bffaa142a440a5bba4e2a8f7a141a440a8c7c0f8b6cbc3c4a142a440c2f9c2b8aae1be63a142a5c9c54ea46ca142a548a4cea440a7e2b2a4acb0a5cdf9d7aabac54bbc43a14b2551",
+    "text_zh": "%C2裡面有５００文錢、一本手卷，一些療傷藥、一雙繡花鞋、玉鐲子、以及一把略為生銹的鐵劍…%Q",
+    "prior_text": "%C2裡面有５００文錢、一本手卷，一些療傷藥、一雙繡花鞋、玉鐲子、以及一把略為生銹的鐵劍…%Q"
+  },
+  {
+    "file": "talk1.dat",
+    "message_index": 683,
+    "raw_hex": "254336afb5b944c361a44621212551",
+    "text_zh": "%C6秘道壞了!!%Q",
+    "prior_text": "%C6秘道壞了!!%Q"
+  },
+  {
+    "file": "talk1.dat",
+    "message_index": 1191,
+    "raw_hex": "254336adf3a1e3a1492551",
+    "text_zh": "%C6哼～！%Q",
+    "prior_text": "%C6哼～！%Q"
+  },
+  {
+    "file": "talk1.dat",
+    "message_index": 1262,
+    "raw_hex": "254336255333b0adb14ead78a147254e254335255335ac4fa1e3bdd6a1e3a76ea1e3bff4a1e3255333a5bba1e3b14ea1e3255331ad78a1492551",
+    "text_zh": "%C6%S3鬼將軍：%N%C5%S5是～誰～吵～醒～%S3本～將～%S1軍！%Q",
+    "prior_text": "%C6%S3鬼將軍：%N%C5%S5是～誰～吵～醒～%S3本～將～%S1軍！%Q"
+  },
+  {
+    "file": "talk1.dat",
+    "message_index": 2052,
+    "raw_hex": "254336b0daa149a1492551",
+    "text_zh": "%C6啊！！%Q",
+    "prior_text": "%C6啊！！%Q"
+  },
+  {
+    "file": "talk1.dat",
+    "message_index": 2313,
+    "raw_hex": "254336b16da8cca147254e254335ac4fa14ba14b2551",
+    "text_zh": "%C6彩依：%N%C5是……%Q",
+    "prior_text": "%C6彩依：%N%C5是……%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 203,
+    "raw_hex": "254336a7f5b370bbbba147254e254335b0daa14bb36fa14b2551",
+    "text_zh": "%C6李逍遙：%N%C5啊…這…%Q",
+    "prior_text": "%C6李逍遙：%N%C5啊…這…%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 309,
+    "raw_hex": "254336b073bc43a550a147254e254335adfca14ba14b2551",
+    "text_zh": "%C6酒劍仙：%N%C5唉……%Q",
+    "prior_text": "%C6酒劍仙：%N%C5唉……%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 314,
+    "raw_hex": "254336a470a7afa147254e254335b6e3a14ba14ba942a14ba14b2551",
+    "text_zh": "%C6小妖：%N%C5嗚……咕……%Q",
+    "prior_text": "%C6小妖：%N%C5嗚……咕……%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 317,
+    "raw_hex": "254335a66ea761a14ba14ba8baa741a94dc646a8e0a668ab4fadaba141254ea7daa5fda8aba440a842a1432551",
+    "text_zh": "%C5好吧……那你和靈兒多保重，%N我先走一步。%Q",
+    "prior_text": "%C5好吧……那你和靈兒多保重，%N我先走一步。%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 346,
+    "raw_hex": "254336aa4ca4eba670a147254e254335adf3a1e3a762a5caa470b8e9a1492551",
+    "text_zh": "%C6林月如：%N%C5哼～呆瓜小賊！%Q",
+    "prior_text": "%C6林月如：%N%C5哼～呆瓜小賊！%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 351,
+    "raw_hex": "254336aa4ca4eba670a147254e254335bba1b0daa149a1482551",
+    "text_zh": "%C6林月如：%N%C5說啊！？%Q",
+    "prior_text": "%C6林月如：%N%C5說啊！？%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 356,
+    "raw_hex": "254336a46aa470a96aa147254e254335b6e3a14ba14ba149254ea7daaaf8b36fbbf2a46aa141b171a8d3a853a6b3a8fcb94ca670a6b9aabaa97db064a143b6e3a14ba573a7daa548abe1abe7bbf2a8a3a448a1482551",
+    "text_zh": "%C6大小姐：%N%C5嗚……！%N我長這麼大，從來沒有受過如此的屈辱。嗚…叫我以後怎麼見人？%Q",
+    "prior_text": "%C6大小姐：%N%C5嗚……！%N我長這麼大，從來沒有受過如此的屈辱。嗚…叫我以後怎麼見人？%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 357,
+    "raw_hex": "254336a7f5b370bbbba147254e254335af75ac4fb9efa4a3a6eda141ae60a970c049a8c7b351b463a448b4dbad74a141b36fac4fa7daaababff9a141a9afa66ea14b2551",
+    "text_zh": "%C6李逍遙：%N%C5真是對不住，害妳險些被惡人欺負，這是我的錯，幸好…%Q",
+    "prior_text": "%C6李逍遙：%N%C5真是對不住，害妳險些被惡人欺負，這是我的錯，幸好…%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 361,
+    "raw_hex": "254336a7f5b370bbbba147254e254335ac4fa7dab74eaef0a5cea8c6a141c049a8c7ae60b16fa968ae51b76ca446a657b860a14ba6dbb7eda8fca970a440bc43a14ba548c5aba8e4b86fa14b2551",
+    "text_zh": "%C6李逍遙：%N%C5是我意氣用事，險些害得姑娘損了名節…自當受妳一劍…以贖其罪…%Q",
+    "prior_text": "%C6李逍遙：%N%C5是我意氣用事，險些害得姑娘損了名節…自當受妳一劍…以贖其罪…%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 374,
+    "raw_hex": "254336b0daa149a1492551",
+    "text_zh": "%C6啊！！%Q",
+    "prior_text": "%C6啊！！%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 377,
+    "raw_hex": "254336aa4ca4eba670a147254e254335adf3a1e3a762a5caa470b8e9a741b751b16fadcbacfca149254eadfea6b3b36fbbf2ae65a9f6b44ea5d5a5d5ab4ba979a446a741a1482551",
+    "text_zh": "%C6林月如：%N%C5哼～呆瓜小賊你想得倒美！%N哪有這麼容易就白白便宜了你？%Q",
+    "prior_text": "%C6林月如：%N%C5哼～呆瓜小賊你想得倒美！%N哪有這麼容易就白白便宜了你？%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 467,
+    "raw_hex": "254336b0daa14ba14b2551",
+    "text_zh": "%C6啊……%Q",
+    "prior_text": "%C6啊……%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 472,
+    "raw_hex": "254336a772a140a1e3a140b0daa149a1492551",
+    "text_zh": "%C6呀　～　啊！！%Q",
+    "prior_text": "%C6呀　～　啊！！%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 822,
+    "raw_hex": "254336b0daa277a277a2772551",
+    "text_zh": "%C6啊───%Q",
+    "prior_text": "%C6啊───%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 852,
+    "raw_hex": "254336ab75a1e3b3e9a1e3b3dea1e3a772a1e3a149a1492551",
+    "text_zh": "%C6哎～喲～喂～呀～！！%Q",
+    "prior_text": "%C6哎～喲～喂～呀～！！%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 930,
+    "raw_hex": "254336b6e3a1e3a1e3a7dabba1aabab3a3ac4faf75aabaa149a149a1492551",
+    "text_zh": "%C6嗚～～我說的都是真的！！！%Q",
+    "prior_text": "%C6嗚～～我說的都是真的！！！%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 932,
+    "raw_hex": "254336b6e3ab7aa1e3a1e3a149a149a1492551",
+    "text_zh": "%C6嗚哇～～！！！%Q",
+    "prior_text": "%C6嗚哇～～！！！%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 1208,
+    "raw_hex": "254336a7f5b370bbbba147254e254335c646a8e0a149c646a8e0a149a149a1492551",
+    "text_zh": "%C6李逍遙：%N%C5靈兒！靈兒！！！%Q",
+    "prior_text": "%C6李逍遙：%N%C5靈兒！靈兒！！！%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 1340,
+    "raw_hex": "254336255331afc8a457b565b5dba7f5a4f3a440ae61a5feae61bad6a141a440aec7bc67b5dbabdcc1e0aabaa672a147254ec254b143a142af52af52a142ae51a94da670a8e02551",
+    "text_zh": "%C6%S1紙上畫著李氏一家全家福，一旁寫著很醜的字：%N嬸婆、爹爹、娘和如兒%Q",
+    "prior_text": "%C6%S1紙上畫著李氏一家全家福，一旁寫著很醜的字：%N嬸婆、爹爹、娘和如兒%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 1341,
+    "raw_hex": "254335255331a6dba56aad5eb6afa558a4d6a67ea141a6fca4f4acf5c343b753a448bca6a146254ea4b5a5cdb1a1bac9aac5b464a4c1a141a8d3a540a641c4f2a5bca446bd74a1432551",
+    "text_zh": "%C5%S1自古英雄出少年，似水紅顏惹人憐；%N今生情盡空悲切，來世再續未了緣。%Q",
+    "prior_text": "%C5%S1自古英雄出少年，似水紅顏惹人憐；%N今生情盡空悲切，來世再續未了緣。%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 1342,
+    "raw_hex": "254335255331c1f6b54db27bb9eac160ac4fb54cb1a1a141a540b6a1aabaafcabed1a141a542a5ceacfcb9daa8d3b6eaa143254eb44ec5fdb36fa440ac71a4a3a673a662aabaa4dbb751a141c0b1b8c9a7daadcca4baa4dfaabab4c1acdfa1432551",
+    "text_zh": "%C5%S1雖然現實總是無情，世間的缺憾，且用美夢來圓。%N就讓這一段不存在的幻想，彌補我們內心的期盼。%Q",
+    "prior_text": "%C5%S1雖然現實總是無情，世間的缺憾，且用美夢來圓。%N就讓這一段不存在的幻想，彌補我們內心的期盼。%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 1345,
+    "raw_hex": "254335acf5c343a670a4eba141b3b1b4b8b6eaafcaa141254eac4aa657b370bbbba141acb0a6f3b464a4c1a146254eac51a4e9c160c160a141a7daa4dfb260bad8a141254eb4c1acdfb9dab8cca141a641b27baadac2dca1432551",
+    "text_zh": "%C5紅顏如月，陰晴圓缺，%N既名逍遙，為何悲切；%N昨日總總，我心深種，%N期盼夢裡，再現芳蹤。%Q",
+    "prior_text": "%C5紅顏如月，陰晴圓缺，%N既名逍遙，為何悲切；%N昨日總總，我心深種，%N期盼夢裡，再現芳蹤。%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 1346,
+    "raw_hex": "254335a44ba67eabe12551",
+    "text_zh": "%C5八年後%Q",
+    "prior_text": "%C5八年後%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 1490,
+    "raw_hex": "254335255331acf5c343a670a4eba6b3b6eaafcaa141a767a657b370bbbbb2f6b464a4c1a146254eac51a4e9c160c160a4dfb260bad8a141a4b5a95db9dab8ccb27baadac2dca1432551",
+    "text_zh": "%C5%S1紅顏如月有圓缺，君名逍遙莫悲切；%N昨日總總心深種，今夜夢裡現芳蹤。%Q",
+    "prior_text": "%C5%S1紅顏如月有圓缺，君名逍遙莫悲切；%N昨日總總心深種，今夜夢裡現芳蹤。%Q"
+  },
+  {
+    "file": "talk2.dat",
+    "message_index": 1491,
+    "raw_hex": "254335255331c1f6b54db27bb9eac160ac4fb54cb1a1a141a540b6a1aabaafcabed1a141a542a5ceacfcb9daa8d3b6eaa143254eb44ec5fdb36fa440ac71a4a3a673a662aabaa4dbb751a141c0b1b8c9a7daadcca4baa4dfaabab4c1acdfa1432551",
+    "text_zh": "%C5%S1雖然現實總是無情，世間的缺憾，且用美夢來圓。%N就讓這一段不存在的幻想，彌補我們內心的期盼。%Q",
+    "prior_text": "%C5%S1雖然現實總是無情，世間的缺憾，且用美夢來圓。%N就讓這一段不存在的幻想，彌補我們內心的期盼。%Q"
+  },
+  {
+    "file": "talk3.dat",
+    "message_index": 384,
+    "raw_hex": "254336a84ca1492551",
+    "text_zh": "%C6汪！%Q",
+    "prior_text": "%C6汪！%Q"
+  },
+  {
+    "file": "talk3.dat",
+    "message_index": 507,
+    "raw_hex": "254336a84ca1492551",
+    "text_zh": "%C6汪！%Q",
+    "prior_text": "%C6汪！%Q"
+  },
+  {
+    "file": "talk3.dat",
+    "message_index": 575,
+    "raw_hex": "254336a7f5b370bbbba147254e254335c5a5a6d1ae76b3c5a9d2a8a5a141a6fca547bbe1a6b3a8e2a7e2a8eaa46ca149a662a455a6b3a7e2a5cdf9d7aabac54bbc43a141a569a75fbdd0ae76b3c5b94ca5d8c140c140a141ac4fa75fadd7b16fa66ea1482551",
+    "text_zh": "%C6李逍遙：%N%C5聽老師傅所言，似乎頗有兩把刷子！在下有把生銹的鐵劍，可否請師傅過目瞧瞧，是否修得好？%Q",
+    "prior_text": "%C6李逍遙：%N%C5聽老師傅所言，似乎頗有兩把刷子！在下有把生銹的鐵劍，可否請師傅過目瞧瞧，是否修得好？%Q"
+  },
+  {
+    "file": "talk3.dat",
+    "message_index": 579,
+    "raw_hex": "254336bf69a44dae76b3c5a147254e254335a4a3b94ca94fa1e3a670aa47a575ac4fadd7b27aa141a45da575afe0a65eadd3a44ba4c0b773bd7da446a1e3c1d9ac4fa14badcda5ceafaab6c7b14baa6ba141c0b0a741adabb773a74dc5b1a440a7e2b5b4a540a66ebc43a1492551",
+    "text_zh": "%C6磨刀師傅：%N%C5不過呢～如果只是修理，也只能回個八分新罷了～還是…俺用祖傳密法，幫你重新冶鑄一把絕世好劍！%Q",
+    "prior_text": "%C6Bladesmith:%N%C5But~if it's just repaired, it can only be 80% new~or...I'll use my ancestral secret method to recast you an unrivaled sword!%Q"
+  },
+  {
+    "file": "talk3.dat",
+    "message_index": 585,
+    "raw_hex": "254336b14ef9d7c54bbc43bb5032353030a4e5bffaa5e6b5b9a6d1ae76b3c52551",
+    "text_zh": "%C6將銹鐵劍與2500文錢交給老師傅%Q",
+    "prior_text": "%C6將銹鐵劍與2500文錢交給老師傅%Q"
+  },
+  {
+    "file": "talk3.dat",
+    "message_index": 884,
+    "raw_hex": "254336ce4e2551",
+    "text_zh": "%C6哞%Q",
+    "prior_text": "%C6哞%Q"
+  },
+  {
+    "file": "talk4.dat",
+    "message_index": 164,
+    "raw_hex": "254336b6e3a14ba14b2551",
+    "text_zh": "%C6嗚……%Q",
+    "prior_text": "%C6嗚……%Q"
+  },
+  {
+    "file": "talk4.dat",
+    "message_index": 169,
+    "raw_hex": "254336b6e3a14ba14b2551",
+    "text_zh": "%C6嗚……%Q",
+    "prior_text": "%C6嗚……%Q"
+  },
+  {
+    "file": "talk4.dat",
+    "message_index": 440,
+    "raw_hex": "254336aee7ab43a968a147254e254335a772a140a1e3a140b0daa149a1492551",
+    "text_zh": "%C6桃青姑：%N%C5呀　～　啊！！%Q",
+    "prior_text": "%C6桃青姑：%N%C5呀　～　啊！！%Q"
+  }
+]

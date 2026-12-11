@@ -1,0 +1,8 @@
+*.obj
+*.lib
+*.exp
+__pycache__/
+backups/
+src/np_patch_sheets/backups/
+unpacked_preview/
+newpal_en_hook.log

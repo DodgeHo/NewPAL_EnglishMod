@@ -1,0 +1,932 @@
+1 New Chinese Paladin
+2 New Chinese Paladin
+3 NewPAL
+10 Please log in to Steam first.
+11 Steam initialization error.
+12 Failed to write system settings.
+13 SDL initialization failed.
+100 None
+; Key display names (do not translate)
+104 A
+105 B
+106 C
+107 D
+108 E
+109 F
+110 G
+111 H
+112 I
+113 J
+114 K
+115 L
+116 M
+117 N
+118 O
+119 P
+120 Q
+121 R
+122 S
+123 T
+124 U
+125 V
+126 W
+127 X
+128 Y
+129 Z
+130 1
+131 2
+132 3
+133 4
+134 5
+135 6
+136 7
+137 8
+138 9
+139 0
+140 RETURN
+141 ESC
+142 BACKSPACE
+143 TAB
+144 SPACE
+145 -
+146 =
+147 [
+148 ]
+149 \
+150 NONUSHASH
+151 ;
+152 '
+153 `
+154 ,
+155 .
+156 /
+157 CAPSLOCK
+158 F1
+159 F2
+160 F3
+161 F4
+162 F5
+163 F6
+164 F7
+165 F8
+166 F9
+167 F10
+168 F11
+169 F12
+170 PRINTSCREEN
+171 SCROLLLOCK
+172 PAUSE
+173 INSERT
+174 HOME
+175 PAGEUP
+176 DELETE
+177 END
+178 PAGEDOWN
+179 RIGHT
+180 LEFT
+181 DOWN
+182 UP
+183 NUMLOCK
+184 KP DIVIDE
+185 KP *
+186 KP -
+187 KP +
+188 KP ENTER
+189 KP 1
+190 KP 2
+191 KP 3
+192 KP 4
+193 KP 5
+194 KP 6
+195 KP 7
+196 KP 8
+197 KP 9
+198 KP 0
+199 KP .
+200 NONUSBACKSLASH
+201 APPLICATION
+202 POWER
+203 KP EQUALS
+204 F13
+205 F14
+206 F15
+207 F16
+208 F17
+209 F18
+210 F19
+211 F20
+212 F21
+213 F22
+214 F23
+215 F24
+216 EXECUTE
+217 HELP
+218 MENU
+219 SELECT
+220 STOP
+221 AGAIN
+222 UNDO
+223 CUT
+224 COPY
+225 PASTE
+226 FIND
+227 MUTE
+228 VOL+
+229 VOL-
+233 KP ,
+234 KP_EQUALSAS400
+235 INTERNATIONAL1
+236 INTERNATIONAL2
+237 Yen
+238 INTERNATIONAL4
+239 INTERNATIONAL5
+240 INTERNATIONAL6
+241 INTERNATIONAL7
+242 INTERNATIONAL8
+243 INTERNATIONAL9
+244 Hangul/English
+245 Chinese Character Conversion
+246 Katakana
+247 Hiragana
+248 Half/Full Width
+249 reserved
+250 reserved
+251 reserved
+252 reserved
+253 ALTERASE
+254 SYSREQ
+255 CANCEL
+256 CLEAR
+257 PRIOR
+258 RETURN2
+259 SEPARATOR
+260 OUT
+261 OPER
+262 CLEARAGAIN
+263 CRSEL
+264 EXSEL
+276 KP 00
+277 KP 000
+278 THOUSANDSSEPARATOR
+279  DECIMALSEPARATOR
+280 CURRENCYUNIT
+281 CURRENCYSUBUNIT
+282 KP LEFTPAREN
+283 KP RIGHTPAREN
+284 KP LEFTBRACE
+285 KP RIGHTBRACE
+286 KP TAB
+287 KP BACKSPACE
+288 KP A
+289 KP B
+290 KP C
+291 KP D
+292 KP E
+293 KP F
+294 KP XOR
+295 KP POWER
+296 KP %
+297 KP LESS
+298 KP GREATER
+299 AMPERSAND
+300 KP_DBLAMPERSAND
+301 KP_VERTICALBAR
+302 KP_DBLVERTICALBAR
+303 KP_COLON
+304 KP_HASH
+305 KP_SPACE
+306 KP_AT
+307 KP_EXCLAM
+308 KP_MEMSTORE
+309 KP_MEMRECALL
+310 KP_MEMCLEAR
+311 KP_MEMADD
+312 KP_MEMSUBTRACT
+313 KP_MEMMULTIPLY
+314 KP_MEMDIVIDE
+315 KP_PLUSMINUS
+316 KP_CLEAR
+317 KP_CLEARENTRY
+318 KP_BINARY
+319 KP_OCTAL
+320 KP_DECIMAL
+321 KP_HEXADECIMAL
+324 L CTRL
+325 L SHIFT
+326 L ALT
+327 L GUI
+328 R CTRL
+329 R SHIFT
+330 R ALT
+331 R GUI
+357 MODE
+358 AUDIONEXT
+359 AUDIOPREV
+360 AUDIOSTOP
+361 AUDIOPLAY
+362 AUDIOMUTE
+363 MEDIASELECT
+364 WWW
+365 MAIL
+366 CALCULATOR
+367 COMPUTER
+368 AC_SEARCH
+369 AC_HOME
+370 AC_BACK
+371 AC_FORWARD
+372 AC_STOP
+373 AC_REFRESH
+374 AC_BOOKMARKS
+375 BRIGHTNESSDOWN
+376 BRIGHTNESSUP
+377 DISPLAYSWITCH
+378 KBDILLUMTOGGLE
+379 KBDILLUMDOWN
+380 KBDILLUMUP
+381 EJECT
+382 SLEEP
+383 APP1
+384 APP2
+397 Left Button
+398 Right Button
+399 Middle Button
+; End key definitions
+1001 Autosave
+1002 Auto
+1003 EXP gained in this battle +%d%%
+1004 Money gained in this battle x%d
+1005 Longfan artifact gains %d bonus EXP
+1006 Attack
+1007 Support
+1008 Recover
+1009 Creature
+1010 Combo
+1011 Heavenly Thunder
+1012 Steal
+1013 Group Attack
+1014 Control
+1015 Hit
+1016 Throw
+1017 Invisible
+1018 Jade Break
+1019 Talisman Craft
+1020 Mouse Hammer
+1021 Shield
+1022 Disassemble
+1023 Focus Qi
+1024 Recover Qi
+1025 Channel
+1026 Longfan
+1027 Change
+1028 Charge
+1029 Counterattack
+1030 Fuse
+1031 Spell
+1032 Item
+1033 Skill
+1034 Defend
+1035 Battle scene data error No.%d!!
+1036 Enemy attacks first!!
+1037 Party attacks first!!
+1038 Longfan artifact upgraded
+1039 Retreat failed!!
+1040 Retreat succeeded!!
+1041 Capture succeeded
+1042 Capture failed
+1043 Successfully stole [%s]!!
+1044 Enemy has no items!!
+1045 Steal failed!!
+1046 Control succeeded!!
+1047 Control failed!!
+1048 Enemy successfully stole [%s]
+1049 Steal failed
+1050 Auto Attack
+1051 Recovered stolen item!!
+1052 Power Attack
+1053 Normal Pact
+1054 Absolute Pact
+1055 HP:%-3d Lock:%-1d Cmd:%-1d Lv:%-2d
+1056 Lock:%d Command:%-3d
+1057 Attack order:
+1058 Party wait order:
+1059 Order:
+1060 Current role:%d SEL:%d
+1061 Invincible:%d UM:%d Battle:%d
+1062 No.:%d
+1063 EXP:%d
+1064 Next-skill EXP:%d
+1065 Next-skill No.:%d
+1066 Cannot retreat!!
+1067 Layer 2
+1068 Layer-2 magic ACT number error!!
+1069 Not enough artifact EXP to keep charging!!
+1070 Not enough stamina points!!
+1071 No guardian; cannot fuse!!
+1072 Already fused; cannot select again!!
+1073 Not enough artifact EXP to fuse!!
+1074 Bait
+1075 Demon Refining
+1076 Talisman Spirit
+1077 Release
+1078 Metal
+1079 Wood
+1080 Water
+1081 Fire
+1082 Earth
+1083 Free Attack
+1084 Conserve Spirit
+1085 Spirit Attack
+1086 Protect Master
+1087 Attack Weak
+1088 Attack Strong
+1089 Aid Allies
+1090 Lock Target
+1091 Capture
+1092 Continue
+1093 Release Power
+1094 None
+1095 Set Guardian
+1096 Guardian Fusion
+1097 HP:%d/%d
+1098 Special %d
+1099 Victory
+1100 Each member gains EXP:%d
+1101 Silver gained:%d
+1102 Artifact EXP gained:%d
+1103 Level Up
+1104 %s reached Lv.%d
+1105 HP:%4d
+1106 Spirit:%4d
+1107 Stamina:%4d
+1108 Strength:%4d
+1109 Endurance:%4d
+1110 Wisdom:%4d
+1111 Agility:%4d
+1112 %s learned a new spell
+1113 %s learned a new skill
+1114 Artifact %s has fully grown!!
+1115 Artifact [%s] changed into [%s]!!
+1116 Artifact
+1117 changed into
+1118 Spoils
+1119 Escape
+1120 Hero escaped successfully!!
+1121 Defeat
+1122 Party wiped out!!
+1123 Talisman crafted
+1124 Got talisman:%s
+1125 Talisman crafting failed
+1126 Got nothing
+1127 ATK:
+1128 DEF:
+1129 AGI:
+1130 ATK
+1131 DEF
+1132 AGI
+1133 Wrong button count!!
+1135 Dialog system (GAON)
+1136 Code value too large (%d)
+1137 Duplicate code value (%d)
+1138 Position outside screen (x%d ,y%d ,w%d ,h%d)
+1139 Dialog system (G_AREA_OFF)
+1142 NPC role actNumber is 0!!
+1143 Talisman Spirit actNumber is 0!!
+1144 Weapon %d has no Power Attack ACT set!!
+1145 [%s] QQ:%d error!!
+1146 Not enough items!!
+1147 Not enough spirit!!
+1148 Not enough stamina!!
+1149 %s failed to escape!!
+1150 Monster data No.%d is wrong!!
+1151 Attack data table No.%d is wrong!!
+1152 Item data No.%d is wrong!!
+1154 Level-up magic number is 0!!
+1155 Magic number is 0!!
+1156 Graphic restore failed
+1157 $1%s$0 resistance to all attacks removed
+1158 $1%s$0 resistance to all attacks activated
+1159 $1All party members$0 gain 50%% Metal resistance
+1160 $1All enemies$0 gain 50%% Metal resistance
+1161 $1%s$0 gains 50%% Metal resistance
+1162 $1All party members$0 gain 50%% Wood resistance
+1163 $1All enemies$0 gain 50%% Wood resistance
+1164 $1%s$0 gains 50%% Wood resistance
+1165 $1All party members$0 gain 50%% Water resistance
+1166 $1All enemies$0 gain 50%% Water resistance
+1167 $1%s$0 gains 50%% Water resistance
+1168 $1All party members$0 gain 50%% Fire resistance
+1169 $1All enemies$0 gain 50%% Fire resistance
+1170 $1%s$0 gains 50%% Fire resistance
+1171 $1All party members$0 gain 50%% Earth resistance
+1172 $1All enemies$0 gain 50%% Earth resistance
+1173 $1%s$0 gains 50%% Earth resistance
+1174 $1All party members$0 Attack$2 up
+1175 $1All enemies$0 Attack$2 up
+1176 $1%s$0 Attack$2 up
+1177 $1All party members$0 Speed$2 up
+1178 $1All enemies$0 Speed$2 up
+1179 $1%s$0 Speed$2 up
+1180 $1All party members$0 Defense$2 up
+1181 $1All enemies$0 Defense$2 up
+1182 $1%s$0 Defense$2 up
+1183 $1%s$0 invisibility activated
+1184 $1%s$0 shield activated
+1185 $1All party members$0 Attack$3 down
+1186 $1All enemies$0 Attack$3 down
+1187 $1%s$0 Attack$3 down
+1188 $1All party members$0 Speed$3 down
+1189 $1All enemies$0 Speed$3 down
+1190 $1%s$0 Speed$3 down
+1191 $1All party members$0 Defense$3 down
+1192 $1All enemies$0 Defense$3 down
+1193 $1%s$0 Defense$3 down
+1194 $1%s$0 Power Attack activated
+1195 $1%s$0 damage transfer activated
+1196 $1%s$0 Metal attack power$2 up
+1197 $1%s$0 Wood attack power$2 up
+1198 $1%s$0 Water attack power$2 up
+1199 $1%s$0 Fire attack power$2 up
+1200 $1%s$0 Earth attack power$2 up
+1201 $1All party members$0 have all support effects removed!!
+1202 $1All enemies$0 have all support effects removed!!
+1203 $1%s$0 has all support effects removed!!
+1204 $1%s$0 Attack up effect removed
+1205 $1%s$0 Speed up effect removed
+1206 $1%s$0 Defense up effect removed
+1207 $1%s$0 Invisibility effect removed
+1208 $1%s$0 Attack down effect removed
+1209 $1%s$0 Speed down effect removed
+1210 $1%s$0 Defense down effect removed
+1211 $1%s$0 Shield effect removed
+1212 $1%s$0 Power Attack effect removed
+1213 $1%s$0 Damage transfer effect removed
+1214 $1%s$0 Metal attack up effect removed
+1215 $1%s$0 Wood attack up effect removed
+1216 $1%s$0 Water attack up effect removed
+1217 $1%s$0 Fire attack up effect removed
+1218 $1%s$0 Earth attack up effect removed
+1219 $1%s$0 Metal resistance up removed
+1220 $1%s$0 Wood resistance up removed
+1221 $1%s$0 Water resistance up removed
+1222 $1%s$0 Fire resistance up removed
+1223 $1%s$0 Earth resistance up removed
+1224 $1%s$0 stole %d silver
+1225 Fast mode on
+1226 Fast mode off
+1227 Blocking passable
+1228 Blocking impassable
+1229 Toggle movement speed
+1230 Setting error\r\nGUID%d ,act[%d] qq[%d] dir[%d]
+1231 Setting error GUID[%d]\r\nact[%d] qq[%d] dir[%d]
+1232 Invalid plot point (%d)
+1233 Illegal variable (%d)(%d)\r\n
+1234 Illegal value (%d)(%d)\r\n
+1235 Role not on map GUID[%d]
+1236 Path system
+1237 Invalid command\r\nGUID(%d)-(%d)
+1238 Path system (piSetpos)
+1239 Path destination out of range >> P(%d) RId(%d) Start(%d/%d) Dest(%d/%d)
+1240 Cannot generate path >> P(%d) GUID(%d) Start(%d/%d) Dest(%d/%d)
+1241 Path
+1242 Path not set >> GUID(%d)\r\n ACT (%d)\r\nQQ (%d)\r\nPATH (%d)
+1243 Role not found in partner record (%d)
+1244 Load items
+1245 Position (%d) equipped undefined item number (%d)
+1246 Load spells
+1247 Role (%d) has undefined spell (%d)
+1248 Lv.%d
+1249 No save data
+1250 Overwrite?
+1251 Yes  No
+1252 %02d h
+1253 %02d m
+1254 %02d s
+1255 Deity
+1256 Demon God
+1257 Immortal Spirit
+1258 Divine Beast
+1259 Demon Beast
+1260 Demon Spirit
+1261 Sprite
+1262 Ghost
+1263 Undead
+1264 Crystal Ore
+1265 Creature
+1266 Weapon
+1267 Armor
+1268 Elixir
+1269 Talisman Device
+1270 Plot
+1271 Human
+1272 Cannot refine
+1273 Curio
+1274 Press any key
+1276 Setup dialog (SetupDialog)
+1277 Invalid role number or not on map GUID(%d)
+1278 Dialog box setting error (act:%d)
+1279 Setting error \r\nact[%d] qq[%d] dir[%d]
+1280 Item name substitution
+1281 !! WARNING !!\r\nNumber string too long\r\n%s
+1282 Invalid number string\r\n%s
+1283 Item not found %d
+1284 Load map
+1285 Invalid battle-rate group [%d]
+1286 Game initialization
+1287 Configured start map code not found (%d)
+1288 Process error
+1289 Read map name
+1290 MapName.txt has no name for map [%d]
+1291 Unknown
+1292 Read passersby
+1293 Duplicate role definition (%d)
+1294 Map (%d) starts dialog (%d)\r\nPasserby (%d) position out of map\r\nMap (%d,%d)\r\nPasserby (%d,%d)
+1295 Map (%d) defines more than four chimney objects
+1296 Role writeback
+1297 Role (%d)\r\nDestination (%d,%d)\r\nnot inside map (%d,%d)
+1298 !!! WARNING !!!
+1299 Role number (%d)\r\nNo matching position found while returning data key\r\nDefinition may be wrong or role no longer exists
+1300 Undefined role [%d]
+1301 Remove partner
+1302 Role (%d) is not a partner
+1303 Role (%d) does not exist
+1304 Read battle rate
+1305 Setting count must be a multiple of 8
+1306 Too long, %s
+1307 Dialog system (TalkEnd)
+1308 GUID(%d)\r\nArray index error (crID %d) (manMax %d) 
+1309 HP
+1311 Stamina
+1312 Max HP
+1313 Max MP
+1314 Max Stamina
+1315 Strength
+1316 Endurance
+1317 Wisdom
+1318 Speed
+1319 Affinity
+1320 Reaction
+1321 Luck
+1322 Evasion
+1323 EXP
+1324 Total EXP
+1325 Level
+1329 Item deletion error
+1330 Item insertion error
+1335 Game Paused
+1336 [%d/%d][%d/%d][playing/%d][mode/%s], scene %s, plot %s
+1337 Scene
+1338 Invalid map plot number (%d)
+1339 Plot number [%d] [%d,%s] [%d,%s]
+1340 Clickable
+1341 Not clickable
+1342 Impassable
+1343 Passable
+1344 Role overlap
+1345 Role [GUID %d] [act %d] [qq %d] [dir %d] [1v%d][2v%d]
+1346 ANI playback error
+1347 No animation frame found
+1350 Chen
+1351 Jingchou
+1352 Ah Chou
+1353 Yu
+1354 Xiaoxue
+1355 Ah Xue
+1356 Tuoba
+1357 Yu'er
+1358 Ah Yu
+1359 Zhang
+1360 Lie
+1361 Ah Lie
+1362 ▲▲
+1363 Chen Mei
+1364 Cannot open LMF file (%s)
+1366 Read map
+1367 Map [%d] is old format
+1368 Map cache error
+1369 No free position available
+1370 Create map cache
+1371 This map is old format
+1372 Cannot create map cache
+1373 File open failed\r\n%s
+1374 Talk%d not found
+1375 Not started from plot point! Do not use R_TRIG!
+1376 Invalid role\r\nGUID[%d]
+1377 Role number (GUID:%d) does not exist on this map (%d)
+1378 Invalid role\r\nGUID %d
+1379 Dialog system
+1380 Dialog system (BTN_JUMP)
+1381 GUID(%d) input value (%d) exceeds branch count
+1382 Dialog system (Change_act)
+1383 Please set a correct graphic-row code GUID(%d) act(%d)
+1384 Dialog system (Scroll_map)
+1385 Previous scroll command has not ended
+1386 Scroll interval must be a power-of-two multiple (X..%d)
+1387 Scroll interval must be a power-of-two multiple (Y..%d)
+1388 Scroll will exceed screen range\r\n(scroll value) L%d.T%d.R%d.B%d\r\n(current screen position) L%d.T%d.R%d.B%d
+1389 Maps has no definition for role [%d]
+1390 Dialog system (Shake_screen)
+1391 Parameter too long
+1392 Talk(%d), code value too large (%d)
+1393 Talk(%d), position outside screen (x%d ,y%d ,w%d ,h%d)
+1394 Talk(%d) code value too large (%d)
+1395 Dialog system (Play_avi), obsolete command
+1396 Configured variable (%d) conflicts with system
+1397 Dialog system (Caption2)
+1398 Configured variable (0) conflicts with system
+1399 Dialog system (Addd_FMan)
+1400 Wrong character number
+1401 Specified frame count (%d) exceeds ACT capacity (%d)
+1402 Role does not exist on map (GUID:%d)
+1403 Map music definition not found\r\n[%d,%d,%d,%d]
+1404 Dialog system (Mag_Learn)
+1405 Role index exceeds four (%d)
+1406 Role (%d) should not learn this spell %s
+1407 Role index or body part out of range\r\nrs(%d) bp(%d)
+1408 Dialog system (Equip)
+1409 Party does not have item (%d)
+1410 Dialog system (Healing)
+1411 Role index [%d] out of range 4.
+1412 Dialog system (DISTANCE)
+1413 GUID(%d)\r\nnot on map
+1414 (Sar_**) role not on map
+1415 Dialog system (attb)
+1416 Illegal attribute code (%d)\r\n
+1417 Role not found %d
+1418 Role not found %d(1)
+1419 Role not found %d(2)
+1420 Value too large (%d); undefined %d
+1421 Dialog system (DISTANCE_role)
+1422 Dialog system (NAME_BOX)
+1423 Number out of range
+1424 Role started by G(%d) is not on map (%d) 
+1425 No command (%d,%x),(%d,%x)
+1426 Dialog system (unlock)
+1427 Path cannot be restored >> RId(%d)\r\n Start(%d/%d) Dest(%d/%d)
+1428 Warning: dialog system (isetpos:mode0)
+1429 GUID(%d) no usable path found\r\nRole will move directly to destination
+1430 Dialog system (isetpos)
+1431 Cannot generate path >> P(%d) crId(%d)\r\n Start(%d/%d) Dest(%d/%d)
+1432 Dialog system (iMove)
+1433 Destination not reached\r\nGUID(%d)\r\nrx%d,ry%d\r\ndx%d,dy%d
+1435 File open
+1436 Idle
+1437 Curious
+1438 Wants to go out
+1439 Wants to play
+1440 Sleepy
+1441 Startled awake
+1442 Run away
+1443 Sleep
+1444 Relax
+1445 Play
+1446 Comfort
+1447 Discipline
+1448 Type setting error
+1449 State setting error
+1450 Sleeping; player turned off light
+1451 Sleeping; fell asleep alone
+1452 Relaxing
+1453 Game 1
+1454 Game 2
+1455 Comforting
+1456 Disciplining
+1457 Metal Talisman Spirit
+1458 Wood Talisman Spirit
+1459 Water Talisman Spirit
+1460 Fire Talisman Spirit
+1461 Earth Talisman Spirit
+1462 Effect::set_fly_ytab: cannot allocate FlyYaddTab
+1463 Effect::set_scr_ytab: cannot allocate ScrYaddTab
+1464 Effect::create_fly_buf(int w,int h): cannot allocate FlyBuf
+1465 particle_put(..) cannot allocate nPtc
+1466 particle_put(..) cannot allocate nPtc->next
+1467 CacheFont cannot allocate
+1468 GRPfont::set_scr_ytab: cannot allocate FontScrYtab
+1469 Lv.%2d/%d
+1471 Element
+1472 Strength  %d
+1473 Endurance %d
+1474 Wisdom    %d
+1475 Agility   %d
+1476 Next Lv.  %d
+1477 EXP       %d
+1478 [Metal] %d%%
+1479 [Wood]  %d%%
+1480 [Water] %d%%
+1481 [Fire]  %d%%
+1482 [Earth] %d%%
+1484 Strength %d
+1485 Spirit   %d
+1486 Essence  %d
+1487 Wisdom   %d
+1488 Agility  %d
+1489 Aptitude %d
+1490 Balance
+1491 Monster Set
+1492 Cannot read item data (%d)
+1493 Data error (%d)
+1494 Read item (book)
+1495 Undefined item number (%d)
+1496 Lv.????
+1497 HP      ????
+1498 Spirit  ????
+1499 Stamina ????
+1500 Attack  ????
+1501 Defense ????
+1502 Agility ????
+1503 Lv.%4d
+1504 Spirit
+1505 Agility
+1506 %s is %4d
+1507 %4s seems %4d
+1508 %4s maybe %4d
+1509 Cannot use now
+1510 %-8s Lv.%2d
+1511 Cannot refine
+1512 Select items in both slots
+1513 Lv.%d
+1514  HP      %4d
+1515  Spirit  %4d
+1516  Stamina %4d
+1517  Attack  %4d
+1518  Defense %4d
+1519  Agility %4d
+1520 Level too low to make pact
+1521 Head
+1522 Body
+1523 Hands
+1532 Return equipped items
+1533 Removed mismatched equipment (%d)
+1534 No items
+1535 Dmg %2d0%%
+1536 Res %2d0%%
+1537 Abs %2d0%%
+1538 Cannot fight barehanded
+1539 Attack
+1540 Defense
+1541 Agility
+1542 Mastery
+1543 Growth
+1544 Identify
+1545 Feet
+1546 Accessory
+1547 Guardian
+1548 Too full to feed
+1549 Wrong element; cannot feed
+1550 Feed directly
+1551 Recover
+1552 Heal
+1553 Enhance
+1554 Use spell
+1555 (%d) has no atktype (%d)
+1559 Cannot use here
+1560 Spirit-world pointer problem
+1561 Maps cannot find this pointer [%d] [role number not found %d]
+1562 Use
+1563 Sort
+1564 Discard
+1565 Discard?
+1566 In use. Reclaim?
+1567 Idle. Use?
+1568 Confirm  Cancel
+1569 !Warning! Item[%d] type[%x] error 
+1570 Sound
+1571 Music
+1572 Swap Space
+1573 Map Effects
+1574 Text Speed
+1575 Not enough save space!
+1576 Game Effects %s
+1577 On
+1578 Off
+1579 Fastest
+1580 Fast
+1581 Normal
+1582 Slow
+1583 Slowest
+1584 Xuan-Yuan Sword 3 Gaiden
+1585  Level %-3d
+1586 Role [%d] level incorrect [%d]
+1587 EXP
+1588 Level Up
+1589  Strength  %-4d
+1590  Endurance %-4d
+1591  Wisdom    %-4d
+1592  Agility   %-4d
+1593  Element 
+1594 Dark
+1595 Wind
+1596 Light
+1597 Resistance
+1598 Ice
+1599 Poison
+1600 Lightning
+1601 Physical
+1602 Up
+1603 Down
+1604 Left
+1605 Right
+1606 Open interface
+1607 Confirm
+1608 Cancel
+1609 Give Up
+1610 Switch 1
+1611 Switch 2
+1612 Help Text
+1613 Prev Page
+1614 Next Page
+1615 Run
+1616 Save
+1617 Load
+1618 Log
+1619 Settings
+1620 Exit
+1621 Cannot save now
+1622 Key Settings
+1623 Quit Game
+1624 Main Menu
+1625 Current progress will be lost
+1626 Quit now?
+1627 Restart?
+1628 Apply  Cancel  Defaults 
+1629 Add Item
+1630 Shop Stock Settings
+1631 Item storage error
+1632 Will you buy or sell?
+1633 Buy
+1634 Execute
+1635 Purchase
+1636 Sell
+1637 Total %d  Balance %d
+1638 Total %d silver. Buy?
+1639 Total %d silver. Sell?
+1640 Equip now?
+1641 Confirm  Cancel 
+1642 Bring more money next time.
+1643 Sell
+1646 ACT memory management error!!
+1647 Start Game
+1648 Load Game
+1649 Connect to check latest version content
+1650 Checking latest version, connecting...
+1651 None (Healing)
+1652 Save complete
+2008 Path No.%d
+2009 Error
+2011 Yes  No
+2012 Popup data problem: incomplete position
+2013 Map code problem (%d)
+2014 Role does not exist (%d) 
+2015 Qi
+2016 Refined %%C6%s%%Q
+2017 Obtained by refining %%C6%s%%Q
+2018 Personal move types exceed limit!!
+2019 Item types exceed limit!!
+2020 Now Loading...
+2021 System update speed too low!! %d frames/sec
+2022 ge error: command list not initialized
+2023 ge error: this plot has no command
+2024 ge error: no such command data item
+2025 ge error: no such command function
+2026 ge error: no such command
+2027 Data header position not found
+2028 Gained EXP %%C6%d%%Q
+2029 Defeated enemies and gained %%C6%d%%C4 coins%%Q
+2030 Obtained %%C6%s%%Q
+2031 %s learned %%C6%s%%Q
+2032 %s stamina increased by %%C6%d%%C4 points%%Q
+2033 %s qi increased by %%C6%d%%C4 points%%Q
+2034 %s martial skill increased by %%C6%d%%C4 points%%Q
+2035 %s spirit increased by %%C6%d%%C4 points%%Q
+2036 %s defense increased by %%C6%d%%C4 points%%Q
+2037 %s agility increased by %%C6%d%%C4 points%%Q
+2038 %s luck increased by %%C6%d%%C4 points%%Q
+2039 PLAYACT command parameter count error!!
+2040 Stole %%C6%d%%C4 coins%%Q
+2041 Stole %%C6%s%%Q
+2042 Stole nothing!!%%Q
+2043 ?%d
+2044 %%C6%s%%C4 Current HP: %%C6%s%%C4 Max HP: %%C6%s%%C4 %%Q
+2045 Got %%C6%d%%C4 coins%%Q
+2046 Victory and defeat are common in war...
+2047 Hero, please try again!!
+2048 Message
+2049 ge error: GeData error => file %s error %d
+2050 ge error: GeData error => data mode does not exist!!
+2051 ge error: GeData%d.dat, group %d!!, previous data No.%d
+2052 ge error: GeData error => data index classification failed!!
+2053 ge error: GeData error => Mode%d has duplicate No.%d!!
+2054 ge error: GeData error => memory too large!!
+2055 ge error: GeData error => parameter count exceeds 20!!
+2056 ge error: parameter type read error!!
+2057 ge error: GeData error => starting keyword incorrect!!
+2058 ge error: GeData error => start is not a keyword!!
+2059 ge error: GeData%d.dat, group %d, previous data No.%d!!
+2060 ge error: GeData error => start cannot be an ending keyword!!
+2061 ge error: GeData error!! command %x has too many parameters
+2062 ge error: GeData error!! command %x has too few parameters
+2063 ge error: GeData error => mode%d,id%d object data does not exist!!
+2064 !!! DANGER: steps exceed 510 !!!
+2065 Hero %d level %d data table is wrong!!
+2066 Price
+2067 Gold

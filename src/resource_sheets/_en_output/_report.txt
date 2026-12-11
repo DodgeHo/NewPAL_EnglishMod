@@ -1,0 +1,65 @@
+sheet_01_main_menu_buttons.png | 003_BTN_UseItem | Items bb=(25, 8, 84, 66)
+sheet_01_main_menu_buttons.png | 004_BTN_Load | Load bb=(26, 7, 88, 67)
+sheet_01_main_menu_buttons.png | 005_BTN_Save | Save bb=(24, 7, 86, 67)
+sheet_01_main_menu_buttons.png | 006_BTN_Equ | Equip bb=(23, 14, 88, 44)
+sheet_01_main_menu_buttons.png | 007_BTN_Skill | Magic bb=(21, 16, 89, 43)
+sheet_01_main_menu_buttons.png | 008_BTN_State | Status bb=(22, 14, 88, 44)
+sheet_01_main_menu_buttons.png | 009_BTN_Option | System bb=(25, 8, 86, 67)
+sheet_01_main_menu_buttons.png | GU_ADD | Add Gu bb=(26, 14, 89, 78)
+sheet_01_main_menu_buttons.png | GU_FIN | Refine Gu bb=(26, 8, 87, 67)
+sheet_01_main_menu_buttons.png | Buy | Buy bb=(8, 7, 77, 84)
+sheet_01_main_menu_buttons.png | Sell | Sell bb=(8, 7, 77, 84)
+sheet_01_main_menu_buttons.png | NewGame | New Game bb=(7, 6, 130, 38)
+sheet_01_main_menu_buttons.png | CONTINUE | Load Game bb=(6, 5, 129, 36)
+sheet_01_main_menu_buttons.png | Exit | Exit bb=(8, 6, 130, 37)
+sheet_01_main_menu_buttons.png | OtherGames | More bb=(1, 20, 72, 78)
+sheet_01_main_menu_buttons.png | HintWebIcon | Guide bb=(4, 6, 76, 76)
+sheet_02_battle_menu_FM.png | FM_01 | Attack bb=(5, 32, 56, 53)
+sheet_02_battle_menu_FM.png | FM_02 | Magic bb=(7, 33, 57, 52)
+sheet_02_battle_menu_FM.png | FM_03 | Items bb=(7, 34, 55, 52)
+sheet_02_battle_menu_FM.png | FM_04 | Defend bb=(7, 30, 56, 50)
+sheet_02_battle_menu_FM.png | FM_05 | Combo bb=(4, 31, 55, 52)
+sheet_02_battle_menu_FM.png | FM_06 | Throw bb=(4, 22, 55, 43)
+sheet_02_battle_menu_FM.png | FM_07 | Equip bb=(4, 31, 54, 52)
+sheet_02_battle_menu_FM.png | FM_08 | Auto bb=(8, 21, 53, 41)
+sheet_02_battle_menu_FM.png | FM_09 | Flee bb=(5, 23, 55, 41)
+sheet_03_rolename_levelup.png | RoleName_0.png | Li Xiaoyao bb=(20, 14, 147, 51) fs=20
+sheet_03_rolename_levelup.png | RoleName_1.png | Lin Yueru bb=(20, 15, 147, 50) fs=20
+sheet_03_rolename_levelup.png | RoleName_2.png | Zhao Ling'er bb=(20, 15, 147, 50) fs=20
+sheet_03_rolename_levelup.png | RoleName_3.png | Anu bb=(20, 15, 147, 49) fs=20
+sheet_03_rolename_levelup.png | RoleName_4.png | Witch Queen bb=(20, 17, 147, 48) fs=20
+sheet_03_rolename_levelup.png | 9050_0.png | Xiaoyao Level Up! bb=(12, 9, 185, 46) fs=15
+sheet_03_rolename_levelup.png | 9050_1.png | Ling'er Level Up! bb=(16, 9, 185, 46) fs=15
+sheet_03_rolename_levelup.png | 9050_2.png | Yueru Level Up! bb=(13, 9, 185, 46) fs=15
+sheet_03_rolename_levelup.png | 9050_3.png | Anu Level Up! bb=(14, 9, 185, 46) fs=15
+sheet_03_rolename_levelup.png | 9050_4.png | Witch Queen Level Up! bb=(13, 9, 185, 46) fs=15
+sheet_04_equip_slots_Stat.png | Stat0.png | Head fs=11
+sheet_04_equip_slots_Stat.png | Stat1.png | Cape fs=11
+sheet_04_equip_slots_Stat.png | Stat2.png | Armor fs=11
+sheet_04_equip_slots_Stat.png | Stat3.png | Weapon fs=11
+sheet_04_equip_slots_Stat.png | Stat4.png | Accessory fs=11
+sheet_04_equip_slots_Stat.png | Stat5.png | Boots fs=11
+sheet_05_title_loading.png | Title.png | title script 38/50
+sheet_05_title_loading.png | Loading0.png | title script 38/50
+sheet_06_options_shops_badges.png | 9006_2.png | dialog bands=[(98, 123), (132, 155), (163, 188)] fs=24
+sheet_06_options_shops_badges.png | 9006_3.png | dialog bands=[(100, 124), (131, 156), (163, 188)] fs=24
+sheet_06_options_shops_badges.png | 9006_4.png | dialog bands=[(100, 124), (132, 155), (163, 189)] fs=24
+sheet_06_options_shops_badges.png | 9017_4.png | Pawn bb=(65, 142, 201, 218) fs=51 col=(114, 31, 14)
+sheet_06_options_shops_badges.png | 9017_6.png | Herbs bb=(50, 137, 186, 213) fs=46 col=(68, 114, 22)
+sheet_06_options_shops_badges.png | 9009_0.png | Heal fs=33 col=(95, 246, 2)
+sheet_06_options_shops_badges.png | 9009_1.png | Ult. fs=33 col=(222, 22, 175)
+sheet_06_options_shops_badges.png | 9009_2.png | Buff fs=33 col=(210, 245, 235)
+sheet_06_options_shops_badges.png | 9009_3.png | Sword fs=33 col=(241, 150, 5)
+sheet_06_options_shops_badges.png | 9009_4.png | Hex fs=33 col=(164, 21, 226)
+sheet_06_options_shops_badges.png | 9009_5.png | Wind fs=33 col=(7, 102, 253)
+sheet_06_options_shops_badges.png | 9009_6.png | Bolt fs=33 col=(90, 0, 254)
+sheet_06_options_shops_badges.png | 9009_7.png | Ice fs=33 col=(28, 180, 235)
+sheet_06_options_shops_badges.png | 9009_8.png | Fire fs=33 col=(227, 24, 6)
+sheet_06_options_shops_badges.png | 9009_9.png | Earth fs=33 col=(245, 224, 220)
+sheet_07_status_bg_9060.png | 9060.png | labels=9 fs=24 col=(64, 16, 3)
+sheet_07_status_bg_9060.png | 9060.png | badge Head fs=8
+sheet_07_status_bg_9060.png | 9060.png | badge Cape fs=8
+sheet_07_status_bg_9060.png | 9060.png | badge Armor fs=8
+sheet_07_status_bg_9060.png | 9060.png | badge Weapon fs=8
+sheet_07_status_bg_9060.png | 9060.png | badge Accessory fs=8
+sheet_07_status_bg_9060.png | 9060.png | badge Boots fs=8

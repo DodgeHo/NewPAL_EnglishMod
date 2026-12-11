@@ -1,0 +1,64 @@
+{
+  "total_cjk_messages": 6592,
+  "total_covered_by_dos98_and_ding": 3625,
+  "total_uncovered_newpal_only": 2967,
+  "unique_patch_entries": 2824,
+  "per_file": {
+    "talk1.dat": {
+      "total_cjk": 2427,
+      "ding_curated": 31,
+      "dos98_oldmsg_jsonl": 996,
+      "dos98_msg_speaker_body": 431,
+      "dos98_msg_body": 81,
+      "dos98_pickup_item": 13,
+      "uncovered": 875
+    },
+    "talk2.dat": {
+      "total_cjk": 1790,
+      "ding_curated": 0,
+      "dos98_oldmsg_jsonl": 172,
+      "dos98_msg_speaker_body": 529,
+      "dos98_msg_body": 48,
+      "dos98_pickup_item": 14,
+      "uncovered": 1027
+    },
+    "talk3.dat": {
+      "total_cjk": 884,
+      "ding_curated": 0,
+      "dos98_oldmsg_jsonl": 13,
+      "dos98_msg_speaker_body": 268,
+      "dos98_msg_body": 4,
+      "dos98_pickup_item": 3,
+      "uncovered": 596
+    },
+    "talk4.dat": {
+      "total_cjk": 583,
+      "ding_curated": 0,
+      "dos98_oldmsg_jsonl": 0,
+      "dos98_msg_speaker_body": 214,
+      "dos98_msg_body": 8,
+      "dos98_pickup_item": 0,
+      "uncovered": 361
+    },
+    "talk7.dat": {
+      "total_cjk": 15,
+      "ding_curated": 0,
+      "dos98_oldmsg_jsonl": 0,
+      "dos98_msg_speaker_body": 5,
+      "dos98_msg_body": 2,
+      "dos98_pickup_item": 0,
+      "uncovered": 8
+    },
+    "talk8.dat": {
+      "total_cjk": 893,
+      "ding_curated": 0,
+      "dos98_oldmsg_jsonl": 0,
+      "dos98_msg_speaker_body": 1,
+      "dos98_msg_body": 792,
+      "dos98_pickup_item": 0,
+      "uncovered": 100
+    }
+  },
+  "patch_tsv": "E:\\SteamLibrary\\steamapps\\common\\EnglishTranslation_MOD\\newpal_work\\hook_mod\\newpal_en_patch.tsv",
+  "uncovered_tsv": "E:\\SteamLibrary\\steamapps\\common\\EnglishTranslation_MOD\\newpal_work\\hook_mod\\uncovered_newpal_lines.tsv"
+}

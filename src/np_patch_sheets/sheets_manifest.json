@@ -1,0 +1,605 @@
+{
+  "resource_dir": "D:\\Downloads\\NewPAL_Patch\\Resource",
+  "sheets": {
+    "np_sheet_01_options.png": {
+      "sheet": "np_sheet_01_options.png",
+      "size": [
+        808,
+        472
+      ],
+      "crop_alpha": false,
+      "entries": [
+        {
+          "file": "np_option_off_0.png",
+          "sheet_box": [
+            8,
+            8,
+            200,
+            232
+          ],
+          "orig_size": [
+            192,
+            224
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            192,
+            224
+          ]
+        },
+        {
+          "file": "np_option_off_1.png",
+          "sheet_box": [
+            208,
+            8,
+            400,
+            232
+          ],
+          "orig_size": [
+            192,
+            224
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            192,
+            224
+          ]
+        },
+        {
+          "file": "np_option_off_2.png",
+          "sheet_box": [
+            408,
+            8,
+            600,
+            232
+          ],
+          "orig_size": [
+            192,
+            224
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            192,
+            224
+          ]
+        },
+        {
+          "file": "np_option_off_3.png",
+          "sheet_box": [
+            608,
+            8,
+            800,
+            232
+          ],
+          "orig_size": [
+            192,
+            224
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            192,
+            224
+          ]
+        },
+        {
+          "file": "np_option_on_0.png",
+          "sheet_box": [
+            8,
+            240,
+            200,
+            464
+          ],
+          "orig_size": [
+            192,
+            224
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            192,
+            224
+          ]
+        },
+        {
+          "file": "np_option_on_1.png",
+          "sheet_box": [
+            208,
+            240,
+            400,
+            464
+          ],
+          "orig_size": [
+            192,
+            224
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            192,
+            224
+          ]
+        },
+        {
+          "file": "np_option_on_2.png",
+          "sheet_box": [
+            408,
+            240,
+            600,
+            464
+          ],
+          "orig_size": [
+            192,
+            224
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            192,
+            224
+          ]
+        },
+        {
+          "file": "np_option_on_3.png",
+          "sheet_box": [
+            608,
+            240,
+            800,
+            464
+          ],
+          "orig_size": [
+            192,
+            224
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            192,
+            224
+          ]
+        }
+      ]
+    },
+    "np_sheet_02_gu_menu.png": {
+      "sheet": "np_sheet_02_gu_menu.png",
+      "size": [
+        656,
+        336
+      ],
+      "crop_alpha": false,
+      "entries": [
+        {
+          "file": "np_gu_menu_2_add_v2.png",
+          "sheet_box": [
+            8,
+            8,
+            216,
+            164
+          ],
+          "orig_size": [
+            208,
+            156
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            208,
+            156
+          ]
+        },
+        {
+          "file": "np_gu_menu_2_craft_v2.png",
+          "sheet_box": [
+            224,
+            8,
+            432,
+            164
+          ],
+          "orig_size": [
+            208,
+            156
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            208,
+            156
+          ]
+        },
+        {
+          "file": "np_gu_menu_3_add_v2.png",
+          "sheet_box": [
+            440,
+            8,
+            648,
+            164
+          ],
+          "orig_size": [
+            208,
+            156
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            208,
+            156
+          ]
+        },
+        {
+          "file": "np_gu_menu_3_quantity_v2.png",
+          "sheet_box": [
+            8,
+            172,
+            216,
+            328
+          ],
+          "orig_size": [
+            208,
+            156
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            208,
+            156
+          ]
+        },
+        {
+          "file": "np_gu_menu_3_craft_v2.png",
+          "sheet_box": [
+            224,
+            172,
+            432,
+            328
+          ],
+          "orig_size": [
+            208,
+            156
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            208,
+            156
+          ]
+        }
+      ]
+    },
+    "np_sheet_03_map_labels.png": {
+      "sheet": "np_sheet_03_map_labels.png",
+      "size": [
+        384,
+        158
+      ],
+      "crop_alpha": false,
+      "entries": [
+        {
+          "file": "np_lr_label_00_v1.png",
+          "sheet_box": [
+            8,
+            8,
+            54,
+            30
+          ],
+          "orig_size": [
+            46,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            46,
+            22
+          ]
+        },
+        {
+          "file": "np_lr_label_01_v1.png",
+          "sheet_box": [
+            102,
+            8,
+            148,
+            30
+          ],
+          "orig_size": [
+            46,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            46,
+            22
+          ]
+        },
+        {
+          "file": "np_lr_label_02_v1.png",
+          "sheet_box": [
+            196,
+            8,
+            282,
+            30
+          ],
+          "orig_size": [
+            86,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            86,
+            22
+          ]
+        },
+        {
+          "file": "np_lr_label_03_v1.png",
+          "sheet_box": [
+            290,
+            8,
+            362,
+            30
+          ],
+          "orig_size": [
+            72,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            72,
+            22
+          ]
+        },
+        {
+          "file": "np_lr_label_04_v1.png",
+          "sheet_box": [
+            8,
+            38,
+            80,
+            60
+          ],
+          "orig_size": [
+            72,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            72,
+            22
+          ]
+        },
+        {
+          "file": "np_lr_label_05_v1.png",
+          "sheet_box": [
+            102,
+            38,
+            174,
+            60
+          ],
+          "orig_size": [
+            72,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            72,
+            22
+          ]
+        },
+        {
+          "file": "np_lr_label_06_v1.png",
+          "sheet_box": [
+            196,
+            38,
+            268,
+            60
+          ],
+          "orig_size": [
+            72,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            72,
+            22
+          ]
+        },
+        {
+          "file": "np_lr_label_07_v1.png",
+          "sheet_box": [
+            290,
+            38,
+            336,
+            60
+          ],
+          "orig_size": [
+            46,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            46,
+            22
+          ]
+        },
+        {
+          "file": "np_lr_label_08_v1.png",
+          "sheet_box": [
+            8,
+            68,
+            80,
+            90
+          ],
+          "orig_size": [
+            72,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            72,
+            22
+          ]
+        },
+        {
+          "file": "np_lr_label_09_v1.png",
+          "sheet_box": [
+            102,
+            68,
+            174,
+            90
+          ],
+          "orig_size": [
+            72,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            72,
+            22
+          ]
+        },
+        {
+          "file": "np_lr_label_10_v1.png",
+          "sheet_box": [
+            196,
+            68,
+            268,
+            90
+          ],
+          "orig_size": [
+            72,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            72,
+            22
+          ]
+        },
+        {
+          "file": "np_lr_label_11_v1.png",
+          "sheet_box": [
+            290,
+            68,
+            362,
+            90
+          ],
+          "orig_size": [
+            72,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            72,
+            22
+          ]
+        },
+        {
+          "file": "np_lr_label_12_v1.png",
+          "sheet_box": [
+            8,
+            98,
+            54,
+            120
+          ],
+          "orig_size": [
+            46,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            46,
+            22
+          ]
+        },
+        {
+          "file": "np_map_label_498_v1.png",
+          "sheet_box": [
+            102,
+            98,
+            167,
+            120
+          ],
+          "orig_size": [
+            65,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            65,
+            22
+          ]
+        },
+        {
+          "file": "np_map_label_499_v1.png",
+          "sheet_box": [
+            196,
+            98,
+            269,
+            119
+          ],
+          "orig_size": [
+            73,
+            21
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            73,
+            21
+          ]
+        },
+        {
+          "file": "np_map_label_502_v1.png",
+          "sheet_box": [
+            290,
+            98,
+            372,
+            117
+          ],
+          "orig_size": [
+            82,
+            19
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            82,
+            19
+          ]
+        },
+        {
+          "file": "np_map_label_518_v1.png",
+          "sheet_box": [
+            8,
+            128,
+            92,
+            150
+          ],
+          "orig_size": [
+            84,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            84,
+            22
+          ]
+        }
+      ]
+    }
+  }
+}

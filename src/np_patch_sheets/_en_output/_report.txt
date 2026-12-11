@@ -1,0 +1,30 @@
+np_sheet_01_options.png | np_option_off_0.png | hi=0 on=False
+np_sheet_01_options.png | np_option_off_1.png | hi=1 on=False
+np_sheet_01_options.png | np_option_off_2.png | hi=2 on=False
+np_sheet_01_options.png | np_option_off_3.png | hi=3 on=False
+np_sheet_01_options.png | np_option_on_0.png | hi=0 on=True
+np_sheet_01_options.png | np_option_on_1.png | hi=1 on=True
+np_sheet_01_options.png | np_option_on_2.png | hi=2 on=True
+np_sheet_01_options.png | np_option_on_3.png | hi=3 on=True
+np_sheet_02_gu_menu.png | np_gu_menu_2_add_v2.png | bands=[(47, 70), (83, 106)] hi=0 fs=27
+np_sheet_02_gu_menu.png | np_gu_menu_2_craft_v2.png | bands=[(47, 70), (82, 107)] hi=1 fs=27
+np_sheet_02_gu_menu.png | np_gu_menu_3_add_v2.png | bands=[(31, 55), (66, 89), (101, 124)] hi=0 fs=23
+np_sheet_02_gu_menu.png | np_gu_menu_3_quantity_v2.png | bands=[(31, 53), (65, 87), (101, 124)] hi=1 fs=23
+np_sheet_02_gu_menu.png | np_gu_menu_3_craft_v2.png | bands=[(31, 53), (66, 89), (99, 125)] hi=2 fs=23
+np_sheet_03_map_labels.png | np_lr_label_00_v1.png | Outside fs=9 brush=False
+np_sheet_03_map_labels.png | np_lr_label_01_v1.png | Main Cave fs=7 brush=False
+np_sheet_03_map_labels.png | np_lr_label_02_v1.png | Upper Short Path fs=10 brush=False
+np_sheet_03_map_labels.png | np_lr_label_03_v1.png | Upper Old Cave fs=8 brush=False
+np_sheet_03_map_labels.png | np_lr_label_04_v1.png | Left Side Cave fs=9 brush=False
+np_sheet_03_map_labels.png | np_lr_label_05_v1.png | Right Side Cave fs=8 brush=False
+np_sheet_03_map_labels.png | np_lr_label_06_v1.png | Round Side Cave fs=8 brush=False
+np_sheet_03_map_labels.png | np_lr_label_07_v1.png | Main Cave fs=7 brush=False
+np_sheet_03_map_labels.png | np_lr_label_08_v1.png | Slanted Path fs=10 brush=False
+np_sheet_03_map_labels.png | np_lr_label_09_v1.png | Narrow Path fs=11 brush=False
+np_sheet_03_map_labels.png | np_lr_label_10_v1.png | Winding Cave fs=9 brush=False
+np_sheet_03_map_labels.png | np_lr_label_11_v1.png | Left Side Cave fs=9 brush=False
+np_sheet_03_map_labels.png | np_lr_label_12_v1.png | Main Hall fs=8 brush=False
+np_sheet_03_map_labels.png | np_map_label_498_v1.png | Main Cave fs=15 brush=True
+np_sheet_03_map_labels.png | np_map_label_499_v1.png | Upper Path fs=15 brush=True
+np_sheet_03_map_labels.png | np_map_label_502_v1.png | Cave Entrance fs=13 brush=True
+np_sheet_03_map_labels.png | np_map_label_518_v1.png | Rakshasa Hall fs=14 brush=True

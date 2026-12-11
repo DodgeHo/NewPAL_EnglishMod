@@ -1,0 +1,2070 @@
+{
+  "resource_dir": "E:\\SteamLibrary\\steamapps\\common\\NewPAL\\Resource",
+  "sheets": {
+    "sheet_01_main_menu_buttons.png": {
+      "sheet": "sheet_01_main_menu_buttons.png",
+      "size": [
+        884,
+        722
+      ],
+      "crop_alpha": false,
+      "entries": [
+        {
+          "file": "003_BTN_UseItem0.png",
+          "sheet_box": [
+            8,
+            8,
+            118,
+            83
+          ],
+          "orig_size": [
+            110,
+            75
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            110,
+            75
+          ]
+        },
+        {
+          "file": "003_BTN_UseItem1.png",
+          "sheet_box": [
+            154,
+            8,
+            264,
+            83
+          ],
+          "orig_size": [
+            110,
+            75
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            110,
+            75
+          ]
+        },
+        {
+          "file": "003_BTN_UseItem2.png",
+          "sheet_box": [
+            300,
+            8,
+            410,
+            83
+          ],
+          "orig_size": [
+            110,
+            75
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            110,
+            75
+          ]
+        },
+        {
+          "file": "004_BTN_Load0.png",
+          "sheet_box": [
+            446,
+            8,
+            556,
+            83
+          ],
+          "orig_size": [
+            110,
+            75
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            110,
+            75
+          ]
+        },
+        {
+          "file": "004_BTN_Load1.png",
+          "sheet_box": [
+            592,
+            8,
+            702,
+            83
+          ],
+          "orig_size": [
+            110,
+            75
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            110,
+            75
+          ]
+        },
+        {
+          "file": "004_BTN_Load2.png",
+          "sheet_box": [
+            738,
+            8,
+            848,
+            83
+          ],
+          "orig_size": [
+            110,
+            75
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            110,
+            75
+          ]
+        },
+        {
+          "file": "005_BTN_Save0.png",
+          "sheet_box": [
+            8,
+            110,
+            118,
+            185
+          ],
+          "orig_size": [
+            110,
+            75
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            110,
+            75
+          ]
+        },
+        {
+          "file": "005_BTN_Save1.png",
+          "sheet_box": [
+            154,
+            110,
+            264,
+            185
+          ],
+          "orig_size": [
+            110,
+            75
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            110,
+            75
+          ]
+        },
+        {
+          "file": "005_BTN_Save2.png",
+          "sheet_box": [
+            300,
+            110,
+            410,
+            185
+          ],
+          "orig_size": [
+            110,
+            75
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            110,
+            75
+          ]
+        },
+        {
+          "file": "006_BTN_Equ0.png",
+          "sheet_box": [
+            446,
+            110,
+            558,
+            170
+          ],
+          "orig_size": [
+            112,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            112,
+            60
+          ]
+        },
+        {
+          "file": "006_BTN_Equ1.png",
+          "sheet_box": [
+            592,
+            110,
+            704,
+            170
+          ],
+          "orig_size": [
+            112,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            112,
+            60
+          ]
+        },
+        {
+          "file": "006_BTN_Equ2.png",
+          "sheet_box": [
+            738,
+            110,
+            850,
+            170
+          ],
+          "orig_size": [
+            112,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            112,
+            60
+          ]
+        },
+        {
+          "file": "007_BTN_Skill0.png",
+          "sheet_box": [
+            8,
+            212,
+            120,
+            272
+          ],
+          "orig_size": [
+            112,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            112,
+            60
+          ]
+        },
+        {
+          "file": "007_BTN_Skill1.png",
+          "sheet_box": [
+            154,
+            212,
+            266,
+            272
+          ],
+          "orig_size": [
+            112,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            112,
+            60
+          ]
+        },
+        {
+          "file": "007_BTN_Skill2.png",
+          "sheet_box": [
+            300,
+            212,
+            412,
+            272
+          ],
+          "orig_size": [
+            112,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            112,
+            60
+          ]
+        },
+        {
+          "file": "008_BTN_State0.png",
+          "sheet_box": [
+            446,
+            212,
+            558,
+            272
+          ],
+          "orig_size": [
+            112,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            112,
+            60
+          ]
+        },
+        {
+          "file": "008_BTN_State1.png",
+          "sheet_box": [
+            592,
+            212,
+            704,
+            272
+          ],
+          "orig_size": [
+            112,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            112,
+            60
+          ]
+        },
+        {
+          "file": "009_BTN_Option_0.png",
+          "sheet_box": [
+            738,
+            212,
+            848,
+            287
+          ],
+          "orig_size": [
+            110,
+            75
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            110,
+            75
+          ]
+        },
+        {
+          "file": "009_BTN_Option_1.png",
+          "sheet_box": [
+            8,
+            314,
+            118,
+            389
+          ],
+          "orig_size": [
+            110,
+            75
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            110,
+            75
+          ]
+        },
+        {
+          "file": "009_BTN_Option_2.png",
+          "sheet_box": [
+            154,
+            314,
+            264,
+            389
+          ],
+          "orig_size": [
+            110,
+            75
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            110,
+            75
+          ]
+        },
+        {
+          "file": "GU_ADD_0.png",
+          "sheet_box": [
+            300,
+            314,
+            412,
+            408
+          ],
+          "orig_size": [
+            112,
+            94
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            112,
+            94
+          ]
+        },
+        {
+          "file": "GU_ADD_1.png",
+          "sheet_box": [
+            446,
+            314,
+            558,
+            408
+          ],
+          "orig_size": [
+            112,
+            94
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            112,
+            94
+          ]
+        },
+        {
+          "file": "GU_ADD_2.png",
+          "sheet_box": [
+            592,
+            314,
+            704,
+            408
+          ],
+          "orig_size": [
+            112,
+            94
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            112,
+            94
+          ]
+        },
+        {
+          "file": "GU_FIN_0.png",
+          "sheet_box": [
+            738,
+            314,
+            848,
+            389
+          ],
+          "orig_size": [
+            110,
+            75
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            110,
+            75
+          ]
+        },
+        {
+          "file": "GU_FIN_1.png",
+          "sheet_box": [
+            8,
+            416,
+            118,
+            491
+          ],
+          "orig_size": [
+            110,
+            75
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            110,
+            75
+          ]
+        },
+        {
+          "file": "GU_FIN_2.png",
+          "sheet_box": [
+            154,
+            416,
+            264,
+            491
+          ],
+          "orig_size": [
+            110,
+            75
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            110,
+            75
+          ]
+        },
+        {
+          "file": "Buy_0.png",
+          "sheet_box": [
+            300,
+            416,
+            412,
+            510
+          ],
+          "orig_size": [
+            112,
+            94
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            112,
+            94
+          ]
+        },
+        {
+          "file": "Buy_1.png",
+          "sheet_box": [
+            446,
+            416,
+            558,
+            510
+          ],
+          "orig_size": [
+            112,
+            94
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            112,
+            94
+          ]
+        },
+        {
+          "file": "Sell_0.png",
+          "sheet_box": [
+            592,
+            416,
+            704,
+            510
+          ],
+          "orig_size": [
+            112,
+            94
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            112,
+            94
+          ]
+        },
+        {
+          "file": "Sell_1.png",
+          "sheet_box": [
+            738,
+            416,
+            850,
+            510
+          ],
+          "orig_size": [
+            112,
+            94
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            112,
+            94
+          ]
+        },
+        {
+          "file": "NewGame_0.png",
+          "sheet_box": [
+            8,
+            518,
+            146,
+            560
+          ],
+          "orig_size": [
+            138,
+            42
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            138,
+            42
+          ]
+        },
+        {
+          "file": "NewGame_1.png",
+          "sheet_box": [
+            154,
+            518,
+            292,
+            560
+          ],
+          "orig_size": [
+            138,
+            42
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            138,
+            42
+          ]
+        },
+        {
+          "file": "CONTINUE_0.png",
+          "sheet_box": [
+            300,
+            518,
+            438,
+            560
+          ],
+          "orig_size": [
+            138,
+            42
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            138,
+            42
+          ]
+        },
+        {
+          "file": "CONTINUE_1.png",
+          "sheet_box": [
+            446,
+            518,
+            584,
+            560
+          ],
+          "orig_size": [
+            138,
+            42
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            138,
+            42
+          ]
+        },
+        {
+          "file": "Exit_0.png",
+          "sheet_box": [
+            592,
+            518,
+            730,
+            560
+          ],
+          "orig_size": [
+            138,
+            42
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            138,
+            42
+          ]
+        },
+        {
+          "file": "Exit_1.png",
+          "sheet_box": [
+            738,
+            518,
+            876,
+            560
+          ],
+          "orig_size": [
+            138,
+            42
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            138,
+            42
+          ]
+        },
+        {
+          "file": "OtherGames.png",
+          "sheet_box": [
+            8,
+            620,
+            87,
+            699
+          ],
+          "orig_size": [
+            79,
+            79
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            79,
+            79
+          ]
+        },
+        {
+          "file": "OtherGamesClick.png",
+          "sheet_box": [
+            154,
+            620,
+            233,
+            699
+          ],
+          "orig_size": [
+            79,
+            79
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            79,
+            79
+          ]
+        },
+        {
+          "file": "HintWebIcon.png",
+          "sheet_box": [
+            300,
+            620,
+            379,
+            699
+          ],
+          "orig_size": [
+            79,
+            79
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            79,
+            79
+          ]
+        },
+        {
+          "file": "HintWebIconClick.png",
+          "sheet_box": [
+            446,
+            620,
+            525,
+            699
+          ],
+          "orig_size": [
+            79,
+            79
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            79,
+            79
+          ]
+        },
+        {
+          "file": "NButton.png",
+          "sheet_box": [
+            592,
+            620,
+            643,
+            650
+          ],
+          "orig_size": [
+            51,
+            30
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            51,
+            30
+          ]
+        },
+        {
+          "file": "NButtonClick.png",
+          "sheet_box": [
+            738,
+            620,
+            789,
+            650
+          ],
+          "orig_size": [
+            51,
+            30
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            51,
+            30
+          ]
+        }
+      ]
+    },
+    "sheet_02_battle_menu_FM.png": {
+      "sheet": "sheet_02_battle_menu_FM.png",
+      "size": [
+        416,
+        348
+      ],
+      "crop_alpha": false,
+      "entries": [
+        {
+          "file": "FM_01_0.png",
+          "sheet_box": [
+            8,
+            8,
+            68,
+            68
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_01_1.png",
+          "sheet_box": [
+            76,
+            8,
+            136,
+            68
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_01_2.png",
+          "sheet_box": [
+            144,
+            8,
+            204,
+            68
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_02_0.png",
+          "sheet_box": [
+            212,
+            8,
+            272,
+            68
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_02_1.png",
+          "sheet_box": [
+            280,
+            8,
+            340,
+            68
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_02_2.png",
+          "sheet_box": [
+            348,
+            8,
+            408,
+            68
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_03_0.png",
+          "sheet_box": [
+            8,
+            76,
+            68,
+            136
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_03_1.png",
+          "sheet_box": [
+            76,
+            76,
+            136,
+            136
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_03_2.png",
+          "sheet_box": [
+            144,
+            76,
+            204,
+            136
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_04_0.png",
+          "sheet_box": [
+            212,
+            76,
+            272,
+            136
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_04_1.png",
+          "sheet_box": [
+            280,
+            76,
+            340,
+            136
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_04_2.png",
+          "sheet_box": [
+            348,
+            76,
+            408,
+            136
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_05_0.png",
+          "sheet_box": [
+            8,
+            144,
+            68,
+            204
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_05_1.png",
+          "sheet_box": [
+            76,
+            144,
+            136,
+            204
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_05_2.png",
+          "sheet_box": [
+            144,
+            144,
+            204,
+            204
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_06_0.png",
+          "sheet_box": [
+            212,
+            144,
+            272,
+            204
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_06_1.png",
+          "sheet_box": [
+            280,
+            144,
+            340,
+            204
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_06_2.png",
+          "sheet_box": [
+            348,
+            144,
+            408,
+            204
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_07_0.png",
+          "sheet_box": [
+            8,
+            212,
+            68,
+            272
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_07_1.png",
+          "sheet_box": [
+            76,
+            212,
+            136,
+            272
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_07_2.png",
+          "sheet_box": [
+            144,
+            212,
+            204,
+            272
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_08_0.png",
+          "sheet_box": [
+            212,
+            212,
+            272,
+            272
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_08_1.png",
+          "sheet_box": [
+            280,
+            212,
+            340,
+            272
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_08_2.png",
+          "sheet_box": [
+            348,
+            212,
+            408,
+            272
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_09_0.png",
+          "sheet_box": [
+            8,
+            280,
+            68,
+            340
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_09_1.png",
+          "sheet_box": [
+            76,
+            280,
+            136,
+            340
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        },
+        {
+          "file": "FM_09_2.png",
+          "sheet_box": [
+            144,
+            280,
+            204,
+            340
+          ],
+          "orig_size": [
+            60,
+            60
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            60
+          ]
+        }
+      ]
+    },
+    "sheet_03_rolename_levelup.png": {
+      "sheet": "sheet_03_rolename_levelup.png",
+      "size": [
+        1038,
+        200
+      ],
+      "crop_alpha": false,
+      "entries": [
+        {
+          "file": "RoleName_0.png",
+          "sheet_box": [
+            8,
+            8,
+            176,
+            60
+          ],
+          "orig_size": [
+            168,
+            52
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            168,
+            52
+          ]
+        },
+        {
+          "file": "RoleName_1.png",
+          "sheet_box": [
+            214,
+            8,
+            382,
+            60
+          ],
+          "orig_size": [
+            168,
+            52
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            168,
+            52
+          ]
+        },
+        {
+          "file": "RoleName_2.png",
+          "sheet_box": [
+            420,
+            8,
+            588,
+            60
+          ],
+          "orig_size": [
+            168,
+            52
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            168,
+            52
+          ]
+        },
+        {
+          "file": "RoleName_3.png",
+          "sheet_box": [
+            626,
+            8,
+            794,
+            60
+          ],
+          "orig_size": [
+            168,
+            52
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            168,
+            52
+          ]
+        },
+        {
+          "file": "RoleName_4.png",
+          "sheet_box": [
+            832,
+            8,
+            1000,
+            60
+          ],
+          "orig_size": [
+            168,
+            52
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            168,
+            52
+          ]
+        },
+        {
+          "file": "9050_0.png",
+          "sheet_box": [
+            8,
+            72,
+            206,
+            128
+          ],
+          "orig_size": [
+            198,
+            56
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            198,
+            56
+          ]
+        },
+        {
+          "file": "9050_1.png",
+          "sheet_box": [
+            214,
+            72,
+            412,
+            128
+          ],
+          "orig_size": [
+            198,
+            56
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            198,
+            56
+          ]
+        },
+        {
+          "file": "9050_2.png",
+          "sheet_box": [
+            420,
+            72,
+            618,
+            128
+          ],
+          "orig_size": [
+            198,
+            56
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            198,
+            56
+          ]
+        },
+        {
+          "file": "9050_3.png",
+          "sheet_box": [
+            626,
+            72,
+            824,
+            128
+          ],
+          "orig_size": [
+            198,
+            56
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            198,
+            56
+          ]
+        },
+        {
+          "file": "9050_4.png",
+          "sheet_box": [
+            832,
+            72,
+            1030,
+            128
+          ],
+          "orig_size": [
+            198,
+            56
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            198,
+            56
+          ]
+        },
+        {
+          "file": "9015_2.png",
+          "sheet_box": [
+            8,
+            136,
+            68,
+            158
+          ],
+          "orig_size": [
+            60,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            22
+          ]
+        },
+        {
+          "file": "9015_4.png",
+          "sheet_box": [
+            214,
+            136,
+            274,
+            158
+          ],
+          "orig_size": [
+            60,
+            22
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            60,
+            22
+          ]
+        }
+      ]
+    },
+    "sheet_04_equip_slots_Stat.png": {
+      "sheet": "sheet_04_equip_slots_Stat.png",
+      "size": [
+        248,
+        168
+      ],
+      "crop_alpha": true,
+      "entries": [
+        {
+          "file": "Stat0.png",
+          "sheet_box": [
+            8,
+            8,
+            80,
+            76
+          ],
+          "orig_size": [
+            640,
+            480
+          ],
+          "orig_crop_box": [
+            351,
+            0,
+            423,
+            68
+          ]
+        },
+        {
+          "file": "Stat1.png",
+          "sheet_box": [
+            88,
+            8,
+            160,
+            80
+          ],
+          "orig_size": [
+            640,
+            480
+          ],
+          "orig_crop_box": [
+            426,
+            3,
+            498,
+            75
+          ]
+        },
+        {
+          "file": "Stat2.png",
+          "sheet_box": [
+            168,
+            8,
+            240,
+            80
+          ],
+          "orig_size": [
+            640,
+            480
+          ],
+          "orig_crop_box": [
+            493,
+            39,
+            565,
+            111
+          ]
+        },
+        {
+          "file": "Stat3.png",
+          "sheet_box": [
+            8,
+            88,
+            80,
+            160
+          ],
+          "orig_size": [
+            640,
+            480
+          ],
+          "orig_crop_box": [
+            540,
+            97,
+            612,
+            169
+          ]
+        },
+        {
+          "file": "Stat4.png",
+          "sheet_box": [
+            88,
+            88,
+            160,
+            160
+          ],
+          "orig_size": [
+            640,
+            480
+          ],
+          "orig_crop_box": [
+            560,
+            168,
+            632,
+            240
+          ]
+        },
+        {
+          "file": "Stat5.png",
+          "sheet_box": [
+            168,
+            88,
+            240,
+            160
+          ],
+          "orig_size": [
+            640,
+            480
+          ],
+          "orig_crop_box": [
+            555,
+            242,
+            627,
+            314
+          ]
+        }
+      ]
+    },
+    "sheet_05_title_loading.png": {
+      "sheet": "sheet_05_title_loading.png",
+      "size": [
+        1304,
+        496
+      ],
+      "crop_alpha": false,
+      "entries": [
+        {
+          "file": "Title.png",
+          "sheet_box": [
+            8,
+            8,
+            648,
+            488
+          ],
+          "orig_size": [
+            640,
+            480
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            640,
+            480
+          ]
+        },
+        {
+          "file": "Loading0.png",
+          "sheet_box": [
+            656,
+            8,
+            1296,
+            488
+          ],
+          "orig_size": [
+            640,
+            480
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    },
+    "sheet_06_options_shops_badges.png": {
+      "sheet": "sheet_06_options_shops_badges.png",
+      "size": [
+        1328,
+        1088
+      ],
+      "crop_alpha": false,
+      "entries": [
+        {
+          "file": "9006_2.png",
+          "sheet_box": [
+            8,
+            8,
+            200,
+            232
+          ],
+          "orig_size": [
+            192,
+            224
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            192,
+            224
+          ]
+        },
+        {
+          "file": "9006_3.png",
+          "sheet_box": [
+            272,
+            8,
+            464,
+            232
+          ],
+          "orig_size": [
+            192,
+            224
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            192,
+            224
+          ]
+        },
+        {
+          "file": "9006_4.png",
+          "sheet_box": [
+            536,
+            8,
+            728,
+            232
+          ],
+          "orig_size": [
+            192,
+            224
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            192,
+            224
+          ]
+        },
+        {
+          "file": "9017_4.png",
+          "sheet_box": [
+            800,
+            8,
+            1056,
+            360
+          ],
+          "orig_size": [
+            256,
+            352
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            256,
+            352
+          ]
+        },
+        {
+          "file": "9017_6.png",
+          "sheet_box": [
+            1064,
+            8,
+            1320,
+            360
+          ],
+          "orig_size": [
+            256,
+            352
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            256,
+            352
+          ]
+        },
+        {
+          "file": "9009_0.png",
+          "sheet_box": [
+            8,
+            368,
+            166,
+            490
+          ],
+          "orig_size": [
+            158,
+            122
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            158,
+            122
+          ]
+        },
+        {
+          "file": "9009_1.png",
+          "sheet_box": [
+            272,
+            368,
+            430,
+            490
+          ],
+          "orig_size": [
+            158,
+            122
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            158,
+            122
+          ]
+        },
+        {
+          "file": "9009_2.png",
+          "sheet_box": [
+            536,
+            368,
+            694,
+            490
+          ],
+          "orig_size": [
+            158,
+            122
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            158,
+            122
+          ]
+        },
+        {
+          "file": "9009_3.png",
+          "sheet_box": [
+            800,
+            368,
+            958,
+            490
+          ],
+          "orig_size": [
+            158,
+            122
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            158,
+            122
+          ]
+        },
+        {
+          "file": "9009_4.png",
+          "sheet_box": [
+            1064,
+            368,
+            1222,
+            490
+          ],
+          "orig_size": [
+            158,
+            122
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            158,
+            122
+          ]
+        },
+        {
+          "file": "9009_5.png",
+          "sheet_box": [
+            8,
+            728,
+            166,
+            850
+          ],
+          "orig_size": [
+            158,
+            122
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            158,
+            122
+          ]
+        },
+        {
+          "file": "9009_6.png",
+          "sheet_box": [
+            272,
+            728,
+            430,
+            850
+          ],
+          "orig_size": [
+            158,
+            122
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            158,
+            122
+          ]
+        },
+        {
+          "file": "9009_7.png",
+          "sheet_box": [
+            536,
+            728,
+            694,
+            850
+          ],
+          "orig_size": [
+            158,
+            122
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            158,
+            122
+          ]
+        },
+        {
+          "file": "9009_8.png",
+          "sheet_box": [
+            800,
+            728,
+            958,
+            850
+          ],
+          "orig_size": [
+            158,
+            122
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            158,
+            122
+          ]
+        },
+        {
+          "file": "9009_9.png",
+          "sheet_box": [
+            1064,
+            728,
+            1222,
+            850
+          ],
+          "orig_size": [
+            158,
+            122
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            158,
+            122
+          ]
+        }
+      ]
+    },
+    "sheet_07_status_bg_9060.png": {
+      "sheet": "sheet_07_status_bg_9060.png",
+      "size": [
+        656,
+        496
+      ],
+      "crop_alpha": false,
+      "entries": [
+        {
+          "file": "9060.png",
+          "sheet_box": [
+            8,
+            8,
+            648,
+            488
+          ],
+          "orig_size": [
+            640,
+            480
+          ],
+          "orig_crop_box": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    }
+  }
+}
